@@ -1,106 +1,106 @@
 {
- "generatedAt": "2026-12-03T14:08:22+03:00",
+ "generatedAt": "2026-12-03T20:18:44+03:00",
  "quotes": {
   "AEFES": {
-   "price": 15.24,
+   "price": 15.17,
    "prevClose": 15.24,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "AKBNK": {
-   "price": 60.65,
+   "price": 59.2,
    "prevClose": 60.7,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "ALBTN": {
-   "price": 20.08,
+   "price": 19.93,
    "prevClose": 20.4,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "ALTNY": {
-   "price": 10.31,
+   "price": 10.32,
    "prevClose": 10.48,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "ANHYT": {
-   "price": 82.45,
+   "price": 82.0,
    "prevClose": 82.55,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "ANSGR": {
-   "price": 20.64,
+   "price": 20.34,
    "prevClose": 20.9,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "ASELS": {
-   "price": 335.25,
+   "price": 329.25,
    "prevClose": 333.75,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "ASTOR": {
-   "price": 166.7,
+   "price": 159.6,
    "prevClose": 162.5,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "BAYRK": {
-   "price": 2.69,
+   "price": 2.62,
    "prevClose": 2.75,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "BIMAS": {
-   "price": 369.0,
+   "price": 365.75,
    "prevClose": 370.0,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "BMSTL": {
-   "price": 29.74,
+   "price": 29.92,
    "prevClose": 29.62,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "BRSAN": {
-   "price": 669.5,
+   "price": 667.5,
    "prevClose": 670.5,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "CCOLA": {
-   "price": 82.7,
+   "price": 82.85,
    "prevClose": 82.65,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "DOAS": {
-   "price": 112.2,
+   "price": 111.2,
    "prevClose": 115.6,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "DOHOL": {
-   "price": 15.52,
+   "price": 15.21,
    "prevClose": 15.44,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
@@ -111,129 +111,129 @@
    "prevClose": 91.95,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "EKGYO": {
-   "price": 15.75,
+   "price": 15.41,
    "prevClose": 15.86,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "EKIM": {
-   "price": 14.86,
+   "price": 14.49,
    "prevClose": 14.86,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "ENKAI": {
-   "price": 80.45,
+   "price": 80.0,
    "prevClose": 81.5,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "ENTRA": {
-   "price": 4.57,
+   "price": 4.59,
    "prevClose": 4.53,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "EREGL": {
-   "price": 30.58,
+   "price": 30.16,
    "prevClose": 30.3,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "EUPWR": {
-   "price": 32.94,
+   "price": 31.96,
    "prevClose": 31.98,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "FROTO": {
-   "price": 67.4,
+   "price": 66.35,
    "prevClose": 68.85,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "GARAN": {
-   "price": 142.3,
+   "price": 140.0,
    "prevClose": 143.0,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "GUBRF": {
-   "price": 287.0,
+   "price": 288.0,
    "prevClose": 286.0,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "HALKB": {
-   "price": 37.84,
+   "price": 37.28,
    "prevClose": 37.92,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "ISCTR": {
-   "price": 12.03,
+   "price": 11.96,
    "prevClose": 12.04,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "ISVEA": {
-   "price": 23.8,
+   "price": 23.46,
    "prevClose": 22.76,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "IZENR": {
-   "price": 3.65,
+   "price": 3.56,
    "prevClose": 3.64,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "IZFAS": {
-   "price": 10.78,
+   "price": 10.26,
    "prevClose": 10.52,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "KARCL": {
-   "price": 43.4,
+   "price": 42.12,
    "prevClose": 41.96,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "KATMR": {
-   "price": 1.2,
+   "price": 1.15,
    "prevClose": 1.21,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "KCHOL": {
-   "price": 189.4,
+   "price": 187.0,
    "prevClose": 191.0,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "KLKIM": {
-   "price": 18.44,
+   "price": 17.84,
    "prevClose": 18.52,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
@@ -247,11 +247,11 @@
    "src": "yahoo"
   },
   "KPEKS": {
-   "price": 48.14,
+   "price": 46.08,
    "prevClose": 46.16,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "KTLEV": {
    "price": 9.15,
@@ -261,91 +261,91 @@
    "src": "yahoo"
   },
   "LMKDC": {
-   "price": 20.58,
+   "price": 20.2,
    "prevClose": 20.86,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "MAALT": {
-   "price": 732.0,
+   "price": 727.5,
    "prevClose": 732.5,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "MASFN": {
-   "price": 30.36,
+   "price": 29.7,
    "prevClose": 29.94,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "MAVI": {
-   "price": 30.8,
+   "price": 30.3,
    "prevClose": 31.18,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "METEN": {
-   "price": 20.08,
+   "price": 20.0,
    "prevClose": 19.92,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "MGROS": {
-   "price": 412.25,
+   "price": 404.5,
    "prevClose": 418.0,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "MIATK": {
-   "price": 20.98,
+   "price": 20.5,
    "prevClose": 20.92,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "MPARK": {
-   "price": 423.75,
+   "price": 424.0,
    "prevClose": 423.75,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "NETGL": {
-   "price": 12.87,
+   "price": 12.6,
    "prevClose": 12.64,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "ORZAX": {
-   "price": 63.15,
+   "price": 61.3,
    "prevClose": 63.0,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "OTKAR": {
-   "price": 302.5,
+   "price": 299.0,
    "prevClose": 305.25,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "PETKM": {
-   "price": 15.01,
+   "price": 14.8,
    "prevClose": 15.38,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "PGSUS": {
-   "price": 152.2,
+   "price": 151.3,
    "prevClose": 150.2,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
@@ -359,193 +359,193 @@
    "src": "yahoo"
   },
   "QUICK": {
-   "price": 48.42,
+   "price": 47.0,
    "prevClose": 48.28,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "REEDR": {
-   "price": 2.12,
+   "price": 2.09,
    "prevClose": 2.13,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "RGYAS": {
-   "price": 153.9,
+   "price": 152.0,
    "prevClose": 155.6,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "RYSAS": {
-   "price": 22.7,
+   "price": 21.9,
    "prevClose": 23.0,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "SAHOL": {
-   "price": 77.75,
+   "price": 77.3,
    "prevClose": 78.45,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "SARKY": {
-   "price": 13.77,
+   "price": 13.71,
    "prevClose": 13.57,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "SASA": {
-   "price": 1.39,
+   "price": 1.37,
    "prevClose": 1.38,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "SISE": {
-   "price": 31.72,
+   "price": 31.42,
    "prevClose": 32.0,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "SKTAS": {
-   "price": 1.17,
+   "price": 1.14,
    "prevClose": 1.15,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "SOHOE": {
-   "price": 4.58,
+   "price": 4.31,
    "prevClose": 4.58,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "SOKM": {
-   "price": 37.04,
+   "price": 36.76,
    "prevClose": 36.66,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "SSAAT": {
-   "price": 21.42,
+   "price": 21.3,
    "prevClose": 20.48,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "TAVHL": {
-   "price": 303.25,
+   "price": 293.0,
    "prevClose": 303.0,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "TCELL": {
-   "price": 87.85,
+   "price": 86.5,
    "prevClose": 88.75,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "THYAO": {
-   "price": 319.75,
+   "price": 319.0,
    "prevClose": 317.25,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "TKNKA": {
-   "price": 38.0,
+   "price": 36.8,
    "prevClose": 36.02,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "TOASO": {
-   "price": 241.8,
+   "price": 241.7,
    "prevClose": 248.0,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "TRENJ": {
-   "price": 73.65,
+   "price": 71.95,
    "prevClose": 73.35,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "TRGYO": {
-   "price": 80.9,
+   "price": 80.8,
    "prevClose": 81.75,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "TRILC": {
-   "price": 0.64,
+   "price": 0.63,
    "prevClose": 0.64,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "TRMET": {
-   "price": 108.1,
+   "price": 105.9,
    "prevClose": 107.0,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "TTKOM": {
-   "price": 45.18,
+   "price": 44.86,
    "prevClose": 46.1,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "TUKAS": {
-   "price": 1.88,
+   "price": 1.86,
    "prevClose": 1.86,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "TUPRS": {
-   "price": 339.0,
+   "price": 326.5,
    "prevClose": 352.25,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "TUREX": {
-   "price": 4.28,
+   "price": 4.2,
    "prevClose": 4.26,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "ULUFA": {
-   "price": 1.38,
+   "price": 1.41,
    "prevClose": 1.36,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "ULUSE": {
-   "price": 122.9,
+   "price": 120.3,
    "prevClose": 122.8,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "USAK": {
    "price": 0.37,
@@ -555,127 +555,127 @@
    "src": "yahoo"
   },
   "VAKBN": {
-   "price": 30.68,
+   "price": 30.32,
    "prevClose": 30.64,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "YKBNK": {
-   "price": 33.02,
+   "price": 32.72,
    "prevClose": 32.94,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
    "src": "yahoo"
   },
   "ZRGYO": {
-   "price": 18.09,
+   "price": 18.03,
    "prevClose": 18.04,
    "d": "2026-12-03",
    "prevD": "2026-12-02",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "AAPL": {
-   "price": 350.95,
-   "prevClose": 351.19,
-   "d": "2026-12-02",
-   "prevD": "2026-12-01",
+   "price": 345.605,
+   "prevClose": 350.95,
+   "d": "2026-12-03",
+   "prevD": "2026-12-02",
    "src": "yahoo",
    "market": "US"
   },
   "AMAT": {
-   "price": 331.23,
-   "prevClose": 345.56,
-   "d": "2026-12-02",
-   "prevD": "2026-12-01",
+   "price": 345.49,
+   "prevClose": 331.23,
+   "d": "2026-12-03",
+   "prevD": "2026-12-02",
    "src": "yahoo",
    "market": "US"
   },
   "AMZN": {
-   "price": 262.47,
-   "prevClose": 262.48,
-   "d": "2026-12-02",
-   "prevD": "2026-12-01",
+   "price": 259.8201,
+   "prevClose": 262.47,
+   "d": "2026-12-03",
+   "prevD": "2026-12-02",
    "src": "yahoo",
    "market": "US"
   },
   "BA": {
-   "price": 172.9,
-   "prevClose": 173.57,
-   "d": "2026-12-02",
-   "prevD": "2026-12-01",
+   "price": 171.74,
+   "prevClose": 172.9,
+   "d": "2026-12-03",
+   "prevD": "2026-12-02",
    "src": "yahoo",
    "market": "US"
   },
   "BABA": {
-   "price": 88.24,
-   "prevClose": 88.55,
-   "d": "2026-12-02",
-   "prevD": "2026-12-01",
+   "price": 87.1979,
+   "prevClose": 88.24,
+   "d": "2026-12-03",
+   "prevD": "2026-12-02",
    "src": "yahoo",
    "market": "US"
   },
   "CGTX": {
-   "price": 0.822,
-   "prevClose": 0.9,
-   "d": "2026-12-02",
-   "prevD": "2026-12-01",
+   "price": 0.846,
+   "prevClose": 0.822,
+   "d": "2026-12-03",
+   "prevD": "2026-12-02",
    "src": "yahoo",
    "market": "US"
   },
   "CLBT": {
-   "price": 12.09,
-   "prevClose": 11.98,
-   "d": "2026-12-02",
-   "prevD": "2026-12-01",
+   "price": 11.835,
+   "prevClose": 12.09,
+   "d": "2026-12-03",
+   "prevD": "2026-12-02",
    "src": "yahoo",
    "market": "US"
   },
   "COIN": {
-   "price": 108.1,
-   "prevClose": 109.59,
-   "d": "2026-12-02",
-   "prevD": "2026-12-01",
+   "price": 99.905,
+   "prevClose": 108.1,
+   "d": "2026-12-03",
+   "prevD": "2026-12-02",
    "src": "yahoo",
    "market": "US"
   },
   "ENVA": {
-   "price": 162.97,
-   "prevClose": 161.02,
-   "d": "2026-12-02",
-   "prevD": "2026-12-01",
+   "price": 162.45,
+   "prevClose": 162.97,
+   "d": "2026-12-03",
+   "prevD": "2026-12-02",
    "src": "yahoo",
    "market": "US"
   },
   "GLND": {
-   "price": 1.89,
-   "prevClose": 1.73,
-   "d": "2026-12-02",
-   "prevD": "2026-12-01",
+   "price": 1.795,
+   "prevClose": 1.89,
+   "d": "2026-12-03",
+   "prevD": "2026-12-02",
    "src": "yahoo",
    "market": "US"
   },
   "HAIN": {
-   "price": 0.12,
+   "price": 0.121,
    "prevClose": 0.12,
-   "d": "2026-12-02",
-   "prevD": "2026-12-01",
+   "d": "2026-12-03",
+   "prevD": "2026-12-02",
    "src": "yahoo",
    "market": "US"
   },
   "INV": {
-   "price": 0.051,
-   "prevClose": 0.131,
-   "d": "2026-12-02",
-   "prevD": "2026-12-01",
+   "price": 0.1224,
+   "prevClose": 0.051,
+   "d": "2026-12-03",
+   "prevD": "2026-12-02",
    "src": "yahoo",
    "market": "US"
   },
   "KO": {
-   "price": 94.58,
-   "prevClose": 93.98,
-   "d": "2026-12-02",
-   "prevD": "2026-12-01",
+   "price": 94.575,
+   "prevClose": 94.58,
+   "d": "2026-12-03",
+   "prevD": "2026-12-02",
    "src": "yahoo",
    "market": "US"
   },
@@ -688,130 +688,130 @@
    "market": "US"
   },
   "LFTO": {
-   "price": 26.21,
-   "prevClose": 23.97,
-   "d": "2026-12-02",
-   "prevD": "2026-12-01",
+   "price": 25.38,
+   "prevClose": 26.21,
+   "d": "2026-12-03",
+   "prevD": "2026-12-02",
    "src": "yahoo",
    "market": "US"
   },
   "LWAY": {
-   "price": 19.41,
-   "prevClose": 19.66,
-   "d": "2026-12-02",
-   "prevD": "2026-12-01",
+   "price": 19.18,
+   "prevClose": 19.41,
+   "d": "2026-12-03",
+   "prevD": "2026-12-02",
    "src": "yahoo",
    "market": "US"
   },
   "MSFT": {
-   "price": 476.54,
-   "prevClose": 475.46,
-   "d": "2026-12-02",
-   "prevD": "2026-12-01",
+   "price": 469.78,
+   "prevClose": 476.54,
+   "d": "2026-12-03",
+   "prevD": "2026-12-02",
    "src": "yahoo",
    "market": "US"
   },
   "MTVA": {
-   "price": 0.953,
-   "prevClose": 0.972,
-   "d": "2026-12-02",
-   "prevD": "2026-12-01",
+   "price": 0.95,
+   "prevClose": 0.953,
+   "d": "2026-12-03",
+   "prevD": "2026-12-02",
    "src": "yahoo",
    "market": "US"
   },
   "MU": {
-   "price": 719.51,
-   "prevClose": 731.58,
-   "d": "2026-12-02",
-   "prevD": "2026-12-01",
+   "price": 766.605,
+   "prevClose": 719.51,
+   "d": "2026-12-03",
+   "prevD": "2026-12-02",
    "src": "yahoo",
    "market": "US"
   },
   "NAVN": {
-   "price": 29.66,
-   "prevClose": 29.37,
-   "d": "2026-12-02",
-   "prevD": "2026-12-01",
+   "price": 30.4,
+   "prevClose": 29.66,
+   "d": "2026-12-03",
+   "prevD": "2026-12-02",
    "src": "yahoo",
    "market": "US"
   },
   "NRIM": {
-   "price": 22.72,
-   "prevClose": 23.15,
-   "d": "2026-12-02",
-   "prevD": "2026-12-01",
+   "price": 22.32,
+   "prevClose": 22.72,
+   "d": "2026-12-03",
+   "prevD": "2026-12-02",
    "src": "yahoo",
    "market": "US"
   },
   "PG": {
-   "price": 174.32,
-   "prevClose": 172.02,
-   "d": "2026-12-02",
-   "prevD": "2026-12-01",
+   "price": 174.08,
+   "prevClose": 174.32,
+   "d": "2026-12-03",
+   "prevD": "2026-12-02",
    "src": "yahoo",
    "market": "US"
   },
   "PLAY": {
-   "price": 6.11,
-   "prevClose": 6.12,
-   "d": "2026-12-02",
-   "prevD": "2026-12-01",
+   "price": 6.12,
+   "prevClose": 6.11,
+   "d": "2026-12-03",
+   "prevD": "2026-12-02",
    "src": "yahoo",
    "market": "US"
   },
   "PYXS": {
-   "price": 2.2,
-   "prevClose": 2.21,
-   "d": "2026-12-02",
-   "prevD": "2026-12-01",
+   "price": 2.1289,
+   "prevClose": 2.2,
+   "d": "2026-12-03",
+   "prevD": "2026-12-02",
    "src": "yahoo",
    "market": "US"
   },
   "SEZL": {
-   "price": 155.15,
-   "prevClose": 149.92,
-   "d": "2026-12-02",
-   "prevD": "2026-12-01",
+   "price": 153.7901,
+   "prevClose": 155.15,
+   "d": "2026-12-03",
+   "prevD": "2026-12-02",
    "src": "yahoo",
    "market": "US"
   },
   "SHOP": {
-   "price": 142.56,
-   "prevClose": 140.88,
-   "d": "2026-12-02",
-   "prevD": "2026-12-01",
+   "price": 142.31,
+   "prevClose": 142.56,
+   "d": "2026-12-03",
+   "prevD": "2026-12-02",
    "src": "yahoo",
    "market": "US"
   },
   "SNAL": {
-   "price": 1.94,
-   "prevClose": 1.99,
-   "d": "2026-12-02",
-   "prevD": "2026-12-01",
+   "price": 1.9586,
+   "prevClose": 1.94,
+   "d": "2026-12-03",
+   "prevD": "2026-12-02",
    "src": "yahoo",
    "market": "US"
   },
   "STRO": {
-   "price": 11.5,
-   "prevClose": 12.71,
-   "d": "2026-12-02",
-   "prevD": "2026-12-01",
+   "price": 12.18,
+   "prevClose": 11.5,
+   "d": "2026-12-03",
+   "prevD": "2026-12-02",
    "src": "yahoo",
    "market": "US"
   },
   "TNON": {
-   "price": 1.38,
-   "prevClose": 1.28,
-   "d": "2026-12-02",
-   "prevD": "2026-12-01",
+   "price": 1.41,
+   "prevClose": 1.38,
+   "d": "2026-12-03",
+   "prevD": "2026-12-02",
    "src": "yahoo",
    "market": "US"
   },
   "TPR": {
-   "price": 131.63,
-   "prevClose": 132.86,
-   "d": "2026-12-02",
-   "prevD": "2026-12-01",
+   "price": 130.405,
+   "prevClose": 131.63,
+   "d": "2026-12-03",
+   "prevD": "2026-12-02",
    "src": "yahoo",
    "market": "US"
   }
@@ -860,15 +860,15 @@
   }
  },
  "fund_errors": {},
- "usdtry": 50.88359832763672,
+ "usdtry": 50.88079833984375,
  "usdtry_prev": 50.855499267578125,
- "gold_gram_try": 6158.35,
+ "gold_gram_try": 6163.41,
  "gold_prevClose": 6016.14,
  "gold_src": "vadeli (GC=F)",
- "xu100": 11052.919921875,
+ "xu100": 10888.2001953125,
  "xu100_prevClose": 11107.599609375,
  "xu100_d": "2026-12-03",
- "spx": 7401.259765625,
- "spx_prevClose": 7404.2001953125,
- "spx_d": "2026-12-02"
+ "spx": 7410.18994140625,
+ "spx_prevClose": 7401.259765625,
+ "spx_d": "2026-12-03"
 }
