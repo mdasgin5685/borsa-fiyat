@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T01:07:26+03:00",
+ "generatedAt": "2026-12-08T07:26:18+03:00",
  "quotes": {
   "AEFES": {
    "price": 15.02,
@@ -616,7 +616,7 @@
    "market": "US"
   },
   "CGTX": {
-   "price": 0.7996,
+   "price": 0.8,
    "prevClose": 0.837,
    "d": "2026-12-07",
    "prevD": "2026-12-04",
@@ -656,7 +656,7 @@
    "market": "US"
   },
   "HAIN": {
-   "price": 0.105,
+   "price": 0.11,
    "prevClose": 0.11,
    "d": "2026-12-07",
    "prevD": "2026-12-04",
@@ -680,10 +680,10 @@
    "market": "US"
   },
   "LESL": {
-   "price": 0.021,
-   "prevClose": 0.025,
-   "d": "2026-12-04",
-   "prevD": "2026-12-03",
+   "price": 0.025,
+   "prevClose": 0.021,
+   "d": "2026-12-07",
+   "prevD": "2026-12-04",
    "src": "yahoo",
    "market": "US"
   },
@@ -712,7 +712,7 @@
    "market": "US"
   },
   "MTVA": {
-   "price": 0.8059,
+   "price": 0.806,
    "prevClose": 0.86,
    "d": "2026-12-07",
    "prevD": "2026-12-04",
@@ -860,14 +860,14 @@
   }
  },
  "fund_errors": {},
- "usdtry": 51.018699645996094,
- "usdtry_prev": 50.98379898071289,
- "gold_gram_try": 6242.78,
- "gold_prevClose": 6201.46,
+ "usdtry": 51.02239990234375,
+ "usdtry_prev": 50.9793701171875,
+ "gold_gram_try": 6234.54,
+ "gold_prevClose": 6200.92,
  "gold_src": "vadeli (GC=F)",
- "xu100": 10922.5,
- "xu100_prevClose": 10888.2001953125,
- "xu100_d": "2026-12-04",
+ "xu100": 10692.400390625,
+ "xu100_prevClose": 10922.5,
+ "xu100_d": "2026-12-07",
  "spx": 7222.5400390625,
  "spx_prevClose": 7297.06982421875,
  "spx_d": "2026-12-07"
