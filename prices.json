@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T07:26:18+03:00",
+ "generatedAt": "2026-12-08T07:43:21+03:00",
  "quotes": {
   "AEFES": {
    "price": 15.02,
@@ -860,9 +860,9 @@
   }
  },
  "fund_errors": {},
- "usdtry": 51.02239990234375,
+ "usdtry": 51.040401458740234,
  "usdtry_prev": 50.9793701171875,
- "gold_gram_try": 6234.54,
+ "gold_gram_try": 6238.54,
  "gold_prevClose": 6200.92,
  "gold_src": "vadeli (GC=F)",
  "xu100": 10692.400390625,
