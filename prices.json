@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T01:39:23+03:00",
+ "generatedAt": "2026-12-17T01:49:57+03:00",
  "quotes": {
   "AEFES": {
    "price": 15.07,
@@ -163,11 +163,11 @@
    "src": "isyatirim"
   },
   "GARAN": {
-   "price": 136.1,
-   "prevClose": 137.3,
-   "d": "2026-12-16",
-   "prevD": "2026-12-15",
-   "src": "isyatirim"
+   "price": 137.3,
+   "prevClose": 137.8,
+   "d": "2026-12-15",
+   "prevD": "2026-12-14",
+   "src": "yahoo"
   },
   "GUBRF": {
    "price": 256.5,
@@ -212,11 +212,11 @@
    "src": "isyatirim"
   },
   "KARCL": {
-   "price": 38.04,
-   "prevClose": 40.12,
-   "d": "2026-12-16",
-   "prevD": "2026-12-15",
-   "src": "isyatirim"
+   "price": 40.12,
+   "prevClose": 42.7,
+   "d": "2026-12-15",
+   "prevD": "2026-12-14",
+   "src": "yahoo"
   },
   "KATMR": {
    "price": 1.11,
@@ -562,11 +562,11 @@
    "src": "isyatirim"
   },
   "YKBNK": {
-   "price": 30.6,
-   "prevClose": 30.82,
-   "d": "2026-12-16",
-   "prevD": "2026-12-15",
-   "src": "isyatirim"
+   "price": 30.82,
+   "prevClose": 31.22,
+   "d": "2026-12-15",
+   "prevD": "2026-12-14",
+   "src": "yahoo"
   },
   "ZRGYO": {
    "price": 15.72,
@@ -860,9 +860,9 @@
   }
  },
  "fund_errors": {},
- "usdtry": 51.29880142211914,
+ "usdtry": 51.299400329589844,
  "usdtry_prev": 51.157371520996094,
- "gold_gram_try": 6063.63,
+ "gold_gram_try": 6063.7,
  "gold_prevClose": 6148.23,
  "gold_src": "vadeli (GC=F)",
  "xu100": 10896.599609375,
