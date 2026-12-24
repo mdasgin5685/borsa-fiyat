@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T23:40:50+03:00",
+ "generatedAt": "2026-12-24T23:57:09+03:00",
  "quotes": {
   "AEFES": {
    "price": 14.27,
@@ -97,14 +97,14 @@
    "prevClose": 96.9,
    "d": "2026-12-24",
    "prevD": "2026-12-23",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "DOHOL": {
    "price": 18.35,
    "prevClose": 17.96,
    "d": "2026-12-24",
    "prevD": "2026-12-23",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "DSTKF": {
    "price": 101.0,
@@ -258,14 +258,14 @@
    "prevClose": 10.5,
    "d": "2026-12-24",
    "prevD": "2026-12-23",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "LMKDC": {
    "price": 18.67,
    "prevClose": 18.52,
    "d": "2026-12-24",
    "prevD": "2026-12-23",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "MAALT": {
    "price": 655.0,
@@ -286,7 +286,7 @@
    "prevClose": 25.14,
    "d": "2026-12-24",
    "prevD": "2026-12-23",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "METEN": {
    "price": 19.88,
@@ -307,14 +307,14 @@
    "prevClose": 22.0,
    "d": "2026-12-24",
    "prevD": "2026-12-23",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "MPARK": {
    "price": 438.5,
    "prevClose": 441.25,
    "d": "2026-12-24",
    "prevD": "2026-12-23",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "NETGL": {
    "price": 21.22,
@@ -377,7 +377,7 @@
    "prevClose": 149.2,
    "d": "2026-12-24",
    "prevD": "2026-12-23",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "RYSAS": {
    "price": 22.78,
@@ -454,14 +454,14 @@
    "prevClose": 80.75,
    "d": "2026-12-24",
    "prevD": "2026-12-23",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "THYAO": {
    "price": 340.25,
    "prevClose": 339.0,
    "d": "2026-12-24",
    "prevD": "2026-12-23",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "TKNKA": {
    "price": 31.7,
@@ -475,7 +475,7 @@
    "prevClose": 291.75,
    "d": "2026-12-24",
    "prevD": "2026-12-23",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "TRENJ": {
    "price": 67.8,
@@ -852,9 +852,9 @@
   }
  },
  "fund_errors": {},
- "usdtry": 51.591739654541016,
+ "usdtry": 51.59428024291992,
  "usdtry_prev": 51.485660552978516,
- "gold_gram_try": 6048.83,
+ "gold_gram_try": 6049.13,
  "gold_prevClose": 5989.88,
  "gold_src": "vadeli (GC=F)",
  "xu100": 11094.4404296875,
