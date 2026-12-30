@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T00:26:55+03:00",
+ "generatedAt": "2026-12-31T00:44:00+03:00",
  "quotes": {
   "AEFES": {
    "price": 14.65,
@@ -79,11 +79,11 @@
    "src": "isyatirim"
   },
   "BRSAN": {
-   "price": 666.0,
-   "prevClose": 716.5,
-   "d": "2026-12-30",
-   "prevD": "2026-12-29",
-   "src": "isyatirim"
+   "price": 716.5,
+   "prevClose": 687.5,
+   "d": "2026-12-29",
+   "prevD": "2026-12-28",
+   "src": "yahoo"
   },
   "CCOLA": {
    "price": 78.45,
@@ -860,9 +860,9 @@
   }
  },
  "fund_errors": {},
- "usdtry": 51.69839859008789,
+ "usdtry": 51.69559860229492,
  "usdtry_prev": 51.653629302978516,
- "gold_gram_try": 5871.35,
+ "gold_gram_try": 5871.03,
  "gold_prevClose": 5919.08,
  "gold_src": "vadeli (GC=F)",
  "xu100": 11475.900390625,
