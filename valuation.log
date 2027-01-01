@@ -1,13 +1,13 @@
-[    12s] BIST 0 AEFES True
-[    33s] BIST 10 BMSTL True
-[    51s] BIST 20 EREGL True
-[    77s] BIST 30 KARCL True
-[   100s] BIST 40 MASFN True
-[   112s] BIST 50 PGSUS True
-[   130s] BIST 60 SKTAS True
-[   142s] BIST 70 TRGYO True
-[   164s] BIST 80 VAKBN True
-[   166s] BIST bitti 82
-[   172s] sektörler bitti 81
-[   178s] ABD bitti 112
+[    32s] BIST 0 AEFES True
+[    73s] BIST 10 BMSTL True
+[   117s] BIST 20 EREGL True
+[   135s] BIST 30 KARCL True
+[   167s] BIST 40 MASFN True
+[   198s] BIST 50 PGSUS True
+[   248s] BIST 60 SKTAS True
+[   285s] BIST 70 TRGYO True
+[   359s] BIST 80 VAKBN True
+[   359s] BIST bitti 82
+[   362s] sektörler bitti 81
+[   368s] ABD bitti 112
 112 şirket değerlendi; hata: 1
