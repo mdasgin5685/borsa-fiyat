@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T00:39:03+03:00",
+ "generatedAt": "2027-01-01T19:54:59+03:00",
  "quotes": {
   "AEFES": {
    "price": 14.94,
@@ -328,7 +328,7 @@
    "prevClose": 67.6,
    "d": "2026-12-31",
    "prevD": "2026-12-30",
-   "src": "isyatirim"
+   "src": "yahoo"
   },
   "OTKAR": {
    "price": 300.25,
@@ -616,7 +616,7 @@
    "market": "US"
   },
   "CGTX": {
-   "price": 0.6289,
+   "price": 0.629,
    "prevClose": 0.605,
    "d": "2026-12-31",
    "prevD": "2026-12-30",
@@ -648,7 +648,7 @@
    "market": "US"
   },
   "GLND": {
-   "price": 1.425,
+   "price": 1.43,
    "prevClose": 1.35,
    "d": "2026-12-31",
    "prevD": "2026-12-30",
@@ -656,7 +656,7 @@
    "market": "US"
   },
   "HAIN": {
-   "price": 0.076,
+   "price": 0.08,
    "prevClose": 0.08,
    "d": "2026-12-31",
    "prevD": "2026-12-30",
@@ -664,10 +664,10 @@
    "market": "US"
   },
   "INV": {
-   "price": 0.25,
-   "prevClose": 0.2849,
-   "d": "2026-12-30",
-   "prevD": "2026-12-29",
+   "price": 0.3,
+   "prevClose": 0.25,
+   "d": "2026-12-31",
+   "prevD": "2026-12-30",
    "src": "yahoo",
    "market": "US"
   },
@@ -680,10 +680,10 @@
    "market": "US"
   },
   "LESL": {
-   "price": 0.013,
-   "prevClose": 0.01,
-   "d": "2026-12-30",
-   "prevD": "2026-12-29",
+   "price": 0.014,
+   "prevClose": 0.013,
+   "d": "2026-12-31",
+   "prevD": "2026-12-30",
    "src": "yahoo",
    "market": "US"
   },
@@ -860,14 +860,14 @@
   }
  },
  "fund_errors": {},
- "usdtry": 51.83190155029297,
- "usdtry_prev": 51.69309997558594,
- "gold_gram_try": 5973.83,
- "gold_prevClose": 5872.74,
+ "usdtry": 51.83639144897461,
+ "usdtry_prev": 51.78879928588867,
+ "gold_gram_try": 5994.18,
+ "gold_prevClose": 5883.62,
  "gold_src": "vadeli (GC=F)",
- "xu100": 11516.900390625,
- "xu100_prevClose": 11475.900390625,
- "xu100_d": "2026-12-30",
+ "xu100": 11762.400390625,
+ "xu100_prevClose": 11516.900390625,
+ "xu100_d": "2026-12-31",
  "spx": 7265.60986328125,
  "spx_prevClose": 7331.43994140625,
  "spx_d": "2026-12-31"
