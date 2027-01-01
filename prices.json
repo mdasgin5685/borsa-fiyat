@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T00:42:55+03:00",
+ "generatedAt": "2027-01-02T00:53:27+03:00",
  "quotes": {
   "AEFES": {
    "price": 14.94,
@@ -188,7 +188,7 @@
    "prevClose": 13.77,
    "d": "2026-12-31",
    "prevD": "2026-12-30",
-   "src": "isyatirim"
+   "src": "yahoo"
   },
   "ISVEA": {
    "price": 18.4,
@@ -244,7 +244,7 @@
    "prevClose": 1.71,
    "d": "2026-12-31",
    "prevD": "2026-12-30",
-   "src": "isyatirim"
+   "src": "yahoo"
   },
   "KPEKS": {
    "price": 54.4,
@@ -258,7 +258,7 @@
    "prevClose": 11.33,
    "d": "2026-12-31",
    "prevD": "2026-12-30",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "LMKDC": {
    "price": 19.27,
@@ -321,7 +321,7 @@
    "prevClose": 19.25,
    "d": "2026-12-31",
    "prevD": "2026-12-30",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "ORZAX": {
    "price": 67.1,
@@ -335,7 +335,7 @@
    "prevClose": 289.25,
    "d": "2026-12-31",
    "prevD": "2026-12-30",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "PETKM": {
    "price": 15.65,
@@ -356,7 +356,7 @@
    "prevClose": 20.22,
    "d": "2026-12-31",
    "prevD": "2026-12-30",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "QUICK": {
    "price": 61.4,
@@ -377,14 +377,14 @@
    "prevClose": 155.1,
    "d": "2026-12-31",
    "prevD": "2026-12-30",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "RYSAS": {
    "price": 24.84,
    "prevClose": 22.72,
    "d": "2026-12-31",
    "prevD": "2026-12-30",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "SAHOL": {
    "price": 78.45,
@@ -419,21 +419,21 @@
    "prevClose": 1.25,
    "d": "2026-12-31",
    "prevD": "2026-12-30",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "SOHOE": {
    "price": 4.23,
    "prevClose": 4.03,
    "d": "2026-12-31",
    "prevD": "2026-12-30",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "SOKM": {
    "price": 37.34,
    "prevClose": 36.96,
    "d": "2026-12-31",
    "prevD": "2026-12-30",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "SSAAT": {
    "price": 21.18,
@@ -496,7 +496,7 @@
    "prevClose": 0.86,
    "d": "2026-12-31",
    "prevD": "2026-12-30",
-   "src": "yahoo"
+   "src": "isyatirim"
   },
   "TRMET": {
    "price": 107.1,
