@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T19:54:59+03:00",
+ "generatedAt": "2027-01-02T00:42:55+03:00",
  "quotes": {
   "AEFES": {
    "price": 14.94,
@@ -251,14 +251,14 @@
    "prevClose": 50.0,
    "d": "2026-12-31",
    "prevD": "2026-12-30",
-   "src": "isyatirim"
+   "src": "yahoo"
   },
   "KTLEV": {
    "price": 11.62,
    "prevClose": 11.33,
    "d": "2026-12-31",
    "prevD": "2026-12-30",
-   "src": "isyatirim"
+   "src": "yahoo"
   },
   "LMKDC": {
    "price": 19.27,
@@ -279,21 +279,21 @@
    "prevClose": 28.94,
    "d": "2026-12-31",
    "prevD": "2026-12-30",
-   "src": "isyatirim"
+   "src": "yahoo"
   },
   "MAVI": {
    "price": 26.16,
    "prevClose": 26.04,
    "d": "2026-12-31",
    "prevD": "2026-12-30",
-   "src": "isyatirim"
+   "src": "yahoo"
   },
   "METEN": {
    "price": 22.62,
    "prevClose": 22.32,
    "d": "2026-12-31",
    "prevD": "2026-12-30",
-   "src": "isyatirim"
+   "src": "yahoo"
   },
   "MGROS": {
    "price": 426.0,
@@ -314,14 +314,14 @@
    "prevClose": 459.75,
    "d": "2026-12-31",
    "prevD": "2026-12-30",
-   "src": "isyatirim"
+   "src": "yahoo"
   },
   "NETGL": {
    "price": 18.95,
    "prevClose": 19.25,
    "d": "2026-12-31",
    "prevD": "2026-12-30",
-   "src": "isyatirim"
+   "src": "yahoo"
   },
   "ORZAX": {
    "price": 67.1,
@@ -335,7 +335,7 @@
    "prevClose": 289.25,
    "d": "2026-12-31",
    "prevD": "2026-12-30",
-   "src": "isyatirim"
+   "src": "yahoo"
   },
   "PETKM": {
    "price": 15.65,
@@ -356,7 +356,7 @@
    "prevClose": 20.22,
    "d": "2026-12-31",
    "prevD": "2026-12-30",
-   "src": "isyatirim"
+   "src": "yahoo"
   },
   "QUICK": {
    "price": 61.4,
@@ -377,14 +377,14 @@
    "prevClose": 155.1,
    "d": "2026-12-31",
    "prevD": "2026-12-30",
-   "src": "isyatirim"
+   "src": "yahoo"
   },
   "RYSAS": {
    "price": 24.84,
    "prevClose": 22.72,
    "d": "2026-12-31",
    "prevD": "2026-12-30",
-   "src": "isyatirim"
+   "src": "yahoo"
   },
   "SAHOL": {
    "price": 78.45,
@@ -419,21 +419,21 @@
    "prevClose": 1.25,
    "d": "2026-12-31",
    "prevD": "2026-12-30",
-   "src": "isyatirim"
+   "src": "yahoo"
   },
   "SOHOE": {
    "price": 4.23,
    "prevClose": 4.03,
    "d": "2026-12-31",
    "prevD": "2026-12-30",
-   "src": "isyatirim"
+   "src": "yahoo"
   },
   "SOKM": {
    "price": 37.34,
    "prevClose": 36.96,
    "d": "2026-12-31",
    "prevD": "2026-12-30",
-   "src": "isyatirim"
+   "src": "yahoo"
   },
   "SSAAT": {
    "price": 21.18,
@@ -496,7 +496,7 @@
    "prevClose": 0.86,
    "d": "2026-12-31",
    "prevD": "2026-12-30",
-   "src": "isyatirim"
+   "src": "yahoo"
   },
   "TRMET": {
    "price": 107.1,
